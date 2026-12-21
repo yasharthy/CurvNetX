@@ -1,0 +1,313 @@
+{
+  "mode": "full",
+  "python": "3.12.16",
+  "versions": {
+    "curvnetx": "0.1.0",
+    "networkx": "3.1",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "torch": "2.6.0",
+    "igraph": "0.11.9",
+    "cvxpy": "1.6.7",
+    "ecos": "2.0.14",
+    "matplotlib": "3.9.4"
+  },
+  "input_sha256": {
+    "football.zip": "147081ba047c919782896b26852f812e65880a9e52f69070069f950eea90c396",
+    "polblogs.zip": "e047df21736fef9037f0450f7d3756ecb16a8e347417723181c0f7e493021ddb",
+    "hyperedges-contact-primary-school-classes.txt": "b3aa6d27740665bcbd2b7c26ce82878be26a46e58b130112c22e37657eb22bae",
+    "node-labels-contact-primary-school-classes.txt": "0af10d34685f0c3caf56631ac290a838ef884317f56d7419208b7c22baedbefd",
+    "hyperedges-contact-high-school-classes.txt": "487d6f265f69706fd926cfbcfaea9eebafab8abc35e4fac574a72544118563b6",
+    "node-labels-contact-high-school-classes.txt": "a429e9a9f7fd12f9d586dd06fd9803a821b7a09afdd55536543a5a3c3382741b"
+  },
+  "methods": [
+    "forman",
+    "ollivier",
+    "sectional",
+    "menger",
+    "haantjes",
+    "resistance"
+  ],
+  "edge_weights": "unit",
+  "ollivier_idleness": 0.5,
+  "haantjes_cutoff": 4,
+  "menger_per_triangle": 1.7320508075688772,
+  "gap_ddof": 1,
+  "cases": {
+    "sbm_0": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 5,
+        "block_size": 10,
+        "p_in": 0.6,
+        "p_out": 0.1,
+        "seed": 0
+      },
+      "graph_sha256": "6b318641a2edcafafc2dd6d71a78d775761acff81ff1f134c4663307978723ff",
+      "selected": true
+    },
+    "sbm_1": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 5,
+        "block_size": 10,
+        "p_in": 0.4,
+        "p_out": 0.2,
+        "seed": 1
+      },
+      "graph_sha256": "5fbf81b5485e94a44cf96bc4fb91764bbac1b06b5e8693129ff09f34808219c5",
+      "selected": true
+    },
+    "sbm_2": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 5,
+        "block_size": 20,
+        "p_in": 0.6,
+        "p_out": 0.1,
+        "seed": 2
+      },
+      "graph_sha256": "17f9047a00083fd4fdcbb5da2eb151be1d75026a1083d529ede7ea62de89254d",
+      "selected": true
+    },
+    "sbm_3": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 5,
+        "block_size": 20,
+        "p_in": 0.4,
+        "p_out": 0.2,
+        "seed": 3
+      },
+      "graph_sha256": "6497f890b03e42ade6fcfbd6ceda142785630178941d71e9f43a9e8ea561d088",
+      "selected": true
+    },
+    "sbm_4": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 10,
+        "block_size": 10,
+        "p_in": 0.6,
+        "p_out": 0.1,
+        "seed": 4
+      },
+      "graph_sha256": "d418c9afbd230f4fdeee492ca0bb7459eac5ff20c8e7a64c26a2594c5bbf319e",
+      "selected": true
+    },
+    "sbm_5": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 10,
+        "block_size": 10,
+        "p_in": 0.4,
+        "p_out": 0.2,
+        "seed": 5
+      },
+      "graph_sha256": "5794922c08c4bd5529e59d7404dd29dcf425a514f92e139ca2b6207d6b004789",
+      "selected": true
+    },
+    "sbm_6": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 10,
+        "block_size": 20,
+        "p_in": 0.6,
+        "p_out": 0.1,
+        "seed": 6
+      },
+      "graph_sha256": "600518c7ccf13f8ddffc409ef9dc72d005ca568455e0e59f9783808d796fafe0",
+      "selected": true
+    },
+    "sbm_7": {
+      "table": 4,
+      "label": "block",
+      "parameters": {
+        "blocks": 10,
+        "block_size": 20,
+        "p_in": 0.4,
+        "p_out": 0.2,
+        "seed": 7
+      },
+      "graph_sha256": "6b2121b802c4e781f893094427b35e900426ea31f0b2026804fb215e420b4df8",
+      "selected": true
+    },
+    "lfr_20_0.05": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.05,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 20,
+        "seed": 0
+      },
+      "graph_sha256": "67d878cbed23a1f23cba7c04bd66076c04df21d7e3971c671b4a88b0098ead92",
+      "selected": true
+    },
+    "lfr_20_0.20": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.2,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 20,
+        "seed": 0
+      },
+      "graph_sha256": "ba221a2a12a0a0d7a69e14efd24845138ff904b180b72401c669b5505e9d59cf",
+      "selected": true
+    },
+    "lfr_20_0.50": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.5,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 20,
+        "seed": 0
+      },
+      "graph_sha256": "d0e97ca7eb3e79a4a48d14d5280f7ba2cb9a0007859c47b707039b7b0f007350",
+      "selected": true
+    },
+    "lfr_20_0.75": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.75,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 20,
+        "seed": 0
+      },
+      "graph_sha256": "6b13a833f53203260f1c64f50915737825e06201b912f7ae27e67db7fa233e04",
+      "selected": true
+    },
+    "lfr_40_0.05": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.05,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 40,
+        "seed": 0
+      },
+      "graph_sha256": "715bd99de5cef7db61d9720ca6ad549cb79168fcfe2ba74b1b6f80396aac6fb2",
+      "selected": true
+    },
+    "lfr_40_0.20": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.2,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 40,
+        "seed": 0
+      },
+      "graph_sha256": "db976d33083d777c3b21bf082500370e82708676c437b76d7a438336f506ee28",
+      "selected": true
+    },
+    "lfr_40_0.50": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.5,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 40,
+        "seed": 0
+      },
+      "graph_sha256": "68aa986ab67d93cc22703e24990dda687c928cd4388abe92ed9e58a5b8788d35",
+      "selected": true
+    },
+    "lfr_40_0.75": {
+      "table": 5,
+      "label": "community",
+      "parameters": {
+        "n": 200,
+        "tau1": 3,
+        "tau2": 2,
+        "mu": 0.75,
+        "average_degree": 10,
+        "max_degree": 20,
+        "min_community": 10,
+        "max_community": 40,
+        "seed": 0
+      },
+      "graph_sha256": "3a0938eebce4ae57d539c7947993b319792dac032b16ac3a0fa621c3fcb1b95e",
+      "selected": true
+    },
+    "karate": {
+      "table": 6,
+      "label": "club",
+      "parameters": {},
+      "graph_sha256": "a2f41eb8c55cc93e67e825f86035f17b46bad5095488c9437d1e717f365e1052",
+      "selected": true
+    },
+    "football": {
+      "table": 6,
+      "label": "value",
+      "parameters": {},
+      "graph_sha256": "40c49be2bfdfe80504f3b8b8ae115a62f0a7c0e23e0e4b28ca99aa093223b1ff",
+      "selected": true
+    },
+    "primary": {
+      "table": 6,
+      "label": "label",
+      "parameters": {},
+      "graph_sha256": "316c1a762f7e95734e9cd87c6944648a9d8f1ae3f8a40c03a689c7d212621edd",
+      "selected": true
+    },
+    "high": {
+      "table": 6,
+      "label": "label",
+      "parameters": {},
+      "graph_sha256": "354a3872bbd6201962767c4fd8d4a31577f546b5594c72d0a6d5f9163ff268eb",
+      "selected": true
+    },
+    "polblogs": {
+      "table": 6,
+      "label": "value",
+      "parameters": {},
+      "graph_sha256": "8697a0d80351383ff8423af37c81555a6a2f8dd104c6a2cbd8cf66acbf098017",
+      "selected": true
+    }
+  }
+}

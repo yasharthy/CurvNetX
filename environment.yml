@@ -1,0 +1,21 @@
+name: curvnetx
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - setuptools>=77
+  - wheel
+  - networkx=3.1
+  - numpy=1.26
+  - scipy=1.14
+  - cvxpy=1.6
+  - ecos=2.0
+  - python-igraph=0.11
+  - pytorch=2.6=cpu*
+  - matplotlib-base=3.9
+  - plotly=5.22.0
+  - pip:
+      - "kaleido==0.1.0.post1; sys_platform == 'win32'"
+      - "kaleido==0.2.1; sys_platform != 'win32'"

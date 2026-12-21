@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+/curvnetx/backends/FormanTriangleUndirected
+/curvnetx/backends/FormanTriangleUndirected.exe
+/curvnetx/backends/FormanTriangleUndirected.lib
+*.obj
+*.pdb
+*.o
+/community_structure/data/
+/community_structure/outputs/football_edges.csv
+/community_structure/outputs/preview/
+/community_structure/outputs/figure10/*.html

@@ -1,3 +1,0 @@
-Added multigraph 1 in the header to let go of networkx error
-Also changed from directed to undirected
-Source: https://websites.umich.edu/~mejn/netdata/
